@@ -7,11 +7,7 @@
   <a href="https://www.linkedin.com/in/manuel-villavieja-romero/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<!--
-DRAFT. Every fact below comes from your CV, your letters or your projects.
-The parts in [square brackets] are yours to write. They were left empty on purpose,
-so nothing in them is invented. Delete these comment blocks when you are done.
--->
+
 
 # The basics
 
@@ -19,17 +15,15 @@ My name is **Manuel Villavieja Romero**. I grew up in Málaga, Spain, and moved 
 
 I am most interested in **jet and rocket propulsion** and **space exploration**. Since coming to the UK I have spent more of my own time on propulsion, reading up on ramjets and solid rocket motors and running my own CFD on a missile at Mach 3.
 
-_[Why you build things, in one or two sentences of your own.]_
+I have always have had a pasion for making this work, I'm not saying this to look good. I was in my school robotics club since I was 6, I have tampered and made contraptions with lego, I used to play games like Kerbal Space program Factorio or Satisfactory, and minecraft with the create mod or gregtech. I am happiest designing mechanism and systems, for me heaven is just a world full of problems that I can fix.
 
 ---
 
 ## Main achievements
 
-- **Top three out of more than 180 entries** in the Siemens Immersive Design Challenge 2026 with Team Bath Hydrobotics, where I designed the top and bottom caps of our float probe.
+- **Top three out of more than 180 entries** in the Siemens Immersive Design Challenge 2026 with Team Bath Hydrobotics, where I designed the top and bottom caps of our float probe, we where Top three out of more than 180 entries.
 - **Self-directed CFD of a missile at Mach 3.** I designed the airframe, validated an SU2 and ParaView workflow on a NACA 0012 aerofoil, then ran the full missile in Ansys Fluent for a drag estimate of about 11.9 kN.
-- **Design lead for a load-bearing bridge** in a six-person team. The bridge withstood a load of 214 N, and the specifications only required 50 N to pass.
 - **87% in Engineering Mathematics and 83% in Thermofluids** in my first year at Bath.
-- **Events Manager of my university's Catholic Society**, where I plan the largest events in the society, like balls, trips and talks, and handle their budgets.
 - **Learnt Python from scratch in two weeks** in summer 2026.
 
 ## Builds I am proud of
@@ -45,14 +39,12 @@ _[Why you build things, in one or two sentences of your own.]_
 
 **More builds:** Neurax, a desktop hub of brain-training games (React and Electron, built with Claude Code), an Arduino that drives an LCD and a buzzer from a Python menu, and small Python programs, including a weather app I built on my own in VS Code with Git.
 
-<!-- Once the project repos are public, link each project name in the table to its repo. -->
 
 ## Experience (short version)
 
 - **Team Bath Hydrobotics**, member (2025 to present). Designed the top and bottom caps of our float probe and helped assemble it. Redesigned the electronics holder to make it 30% lighter.
 - **Catholic Society, University of Bath**, Events Manager. I plan the society's largest events, including inter-city trips, balls, formal dinners and talks, and handle their budgets.
 - **Farmacia Mata, Pharmacy Assistant, Málaga** (June to August 2025). Stock and inventory, compounding medicines in the on-site lab under quality control and safety procedures, and front desk and cashier work.
-- **MIT on edX** (2024). Three courses on manufacturing and finance in engineering, 72%.
 
 ## Education
 
@@ -63,37 +55,29 @@ _[Why you build things, in one or two sentences of your own.]_
 
 ## How I work
 
-<!--
-Write these yourself, a sentence or two each. Things from your own record you could use:
-- you learnt Python from scratch in two weeks
-- when the Arduino could not power the robot arm's servos, you redesigned it around an external supply
-- you traced a CFD result that was ten times too high to a typo in the inlet pressure
--->
 
-**What gets me going:** _[your words]_
 
-**What frustrates me:** _[your words]_
+**What gets me going:** A clear plan and work to do
 
-**Strengths:** _[your words]_
+**What frustrates me:** When the decisions are arbitrary
 
-**What I am working on:** _[your words]_
+**Strengths:** Work ethic, tecnical problems and organisation
 
-**How I communicate:** _[your words]_
+**What I am working on:** My degree (Aerospace does earn its reputation), however when i have free time im looking for ways to improve my current routine
+
+**How I communicate:** I say things dirrectly, trying to comunicate as easily as posible.
 
 ---
 
 ## Outside engineering
 
-I am on the University of Bath fencing team. I have read many books on space, like *Rocket Men* by Robert Kurson.
-
-_[Anything else you want them to know: sport, books, music, where you are from.]_
+I am on the University of Bath kickboxing team. I have read many books on space, like *Rocket Men* by Robert Kurson.
+I am a body buildbuilder, I have done a hole course worth of research into hypertrophy, I treat this more like a science and a way of life.
+I am very religious, I am events manager for the catholic society at the Uni of bath, I am a member  of the confraternity of the holy sepulcure and our lady of solitude, and of the confraternity of the true cross. I was also port of the  eqlisisatical choir of the confraternity of christ of love and our lady of charity
 
 ## My vision
 
-_[Where you want to be in five years, and why The Exponential Fellowship. Two or three sentences in your own words.]_
-
-<!-- From your notes: you want to find out where your strengths lie, and you are most interested in propulsion and space. Start from that and make it yours. -->
-
+It has been 5 years since I first discovered the philosophy of trying to be better and improving ones self. If i continue in 5 years i will be unrecongisibe. I am convinced that if i keep it up, I will achieve all my dreams regardless of luck. I want to be in a comunity in which i can find like minded individuals
 ## Links
 
 - **GitHub:** https://github.com/ManuelVillaviejaRomero
