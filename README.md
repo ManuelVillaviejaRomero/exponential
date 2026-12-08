@@ -3,82 +3,85 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ManuelVillaviejaRomero"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/manuel-villavieja-romero/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <b>English</b> · <a href="README.es.md">Español</a>
 </p>
 
-
+<p align="center">
+  <a href="https://github.com/ManuelVillaviejaRomero"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/manuel-villavieja-romero/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://manuelvillaviejaromero.github.io"><img src="https://img.shields.io/badge/Portfolio-0A7C84?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+</p>
 
 # The basics
 
 My name is **Manuel Villavieja Romero**. I grew up in Málaga, Spain, and moved to the UK in September 2025 to study **MEng Aerospace Engineering** at the University of Bath, with a year in industry. I speak Spanish and English, and I know the basics of German.
 
-I am most interested in **jet and rocket propulsion** and **space exploration**. Since coming to the UK I have spent more of my own time on propulsion, reading up on ramjets and solid rocket motors and running my own CFD on a missile at Mach 3.
+I have always had a passion for making things work, and I am not saying this to look good. I was in my school's robotics club from the age of six, I have tinkered and built contraptions with LEGO, and I used to play games like Kerbal Space Program, Factorio and Satisfactory, and Minecraft with the Create and GregTech mods. I am happiest designing mechanisms and systems. For me, heaven is just a world full of problems that I can fix.
 
-I have always have had a pasion for making this work, I'm not saying this to look good. I was in my school robotics club since I was 6, I have tampered and made contraptions with lego, I used to play games like Kerbal Space program Factorio or Satisfactory, and minecraft with the create mod or gregtech. I am happiest designing mechanism and systems, for me heaven is just a world full of problems that I can fix.
+Right now that means **jet and rocket propulsion** and **space exploration**. Since coming to the UK I have spent more of my own time on propulsion, reading up on ramjets and solid rocket motors and running my own CFD on a missile at Mach 3.
 
 ---
 
 ## Main achievements
 
-- **Top three out of more than 180 entries** in the Siemens Immersive Design Challenge 2026 with Team Bath Hydrobotics, where I designed the top and bottom caps of our float probe, we where Top three out of more than 180 entries.
-- **Self-directed CFD of a missile at Mach 3.** I designed the airframe, validated an SU2 and ParaView workflow on a NACA 0012 aerofoil, then ran the full missile in Ansys Fluent for a drag estimate of about 11.9 kN.
-- **87% in Engineering Mathematics and 83% in Thermofluids** in my first year at Bath.
-- **Learnt Python from scratch in two weeks** in summer 2026.
+- With Team Bath Hydrobotics we finished in the **top three out of more than 180 entries** in the Siemens Immersive Design Challenge 2026. I designed the top and bottom caps of our float probe.
+- I designed my own missile and **taught myself CFD** to see how it behaves at **Mach 3**.
+- I got **87% in Engineering Mathematics** and **83% in Thermofluids** in my first year at Bath.
+- I **learnt Python from scratch in two weeks** in summer 2026.
 
-## Builds I am proud of
+## Things I have built
 
-| Project | My role and tools | Result |
+| Project | What I did | What came out of it |
 |---|---|---|
-| **Mach 3 missile CFD** | Solo and self-directed. Designed the airframe. Ansys Fluent and Meshing, SU2, ParaView | Drag of about 11.9 kN (Cd about 1.47). Meshes kept failing at 0.16 mm fin-tip edges, which I fixed by merging faces with virtual cells |
-| **3D-printed robot arm** | Solo. Autodesk Inventor, 3D printing, Arduino, servos, MATLAB | Three degrees of freedom and 30 cm reach, controlled from MATLAB with potentiometers. The Arduino could not power all three servos, so I redesigned it around an external supply |
-| **5-inch FPV drone** | Built from bought parts. Betaflight | 567 g and €165. I handled the budget and part compatibility, did the calibration and pre-flight checks, then flight-tested it |
-| **Float probe caps**, Team Bath Hydrobotics | Designer | Both caps were machined from steel, with threading and three O-rings each. The top cap is lighter than the bottom one to shift the centre of mass downward |
-| **Hollowpoint** | Built with Claude Code as an AI pair programmer. Godot 4.7, Python | A complete twin-stick roguelite with procedural art and synthesised audio that holds about 59 fps on integrated graphics |
-| **worldgen** | Built with Claude Code as an AI pair programmer. Python, numpy, SciPy | A planet generator that runs plate tectonics on a Voronoi grid of the whole sphere, watchable in real time |
+| **Missile at Mach 3** | Designed the airframe and simulated it in Ansys Fluent, after first checking my own SU2 workflow against published aerofoil data | A drag estimate of about 11.9 kN. The mesh kept failing until I traced the cause to an edge only 0.16 mm long at each fin tip, and fixed it |
+| **Robot arm** | Designed it in Inventor, 3D-printed the parts and controlled it from MATLAB through an Arduino | Three joints and 30 cm of reach. The Arduino could not power all three servos, so I redesigned it around an external supply |
+| **FPV drone** | Built a 5-inch drone from bought parts and set it up in Betaflight | 567 g for €165. I sorted out the budget and part compatibility, calibrated it and flew it |
+| **Float probe caps**, Team Bath Hydrobotics | Designed the top and bottom caps | Machined steel with three O-rings each. The top cap is lighter to shift the centre of mass downward, and our team reached the top three of the Siemens challenge |
+| **Hollowpoint** | Built a complete game with Claude Code, an AI coding assistant | A twin-stick roguelite where every image and sound is generated by code, running at about 59 fps on a laptop |
+| **worldgen** | Built a planet generator with Claude Code, an AI coding assistant | Plate tectonics simulated on a grid that covers the whole sphere, which you can watch in real time |
 
-**More builds:** Neurax, a desktop hub of brain-training games (React and Electron, built with Claude Code), an Arduino that drives an LCD and a buzzer from a Python menu, and small Python programs, including a weather app I built on my own in VS Code with Git.
+I also made a weather app on my own in VS Code, a set of small Python games, an Arduino that drives an LCD and a buzzer from a Python menu, and Neurax, a hub of brain-training games built with Claude Code.
 
+## Background
 
-## Experience (short version)
-
-- **Team Bath Hydrobotics**, member (2025 to present). Designed the top and bottom caps of our float probe and helped assemble it. Redesigned the electronics holder to make it 30% lighter.
-- **Catholic Society, University of Bath**, Events Manager. I plan the society's largest events, including inter-city trips, balls, formal dinners and talks, and handle their budgets.
-- **Farmacia Mata, Pharmacy Assistant, Málaga** (June to August 2025). Stock and inventory, compounding medicines in the on-site lab under quality control and safety procedures, and front desk and cashier work.
-
-## Education
-
-- **University of Bath**, MEng (Hons) Aerospace Engineering with a year in industry (2025 to 2030). First year: Engineering Mathematics 87%, Thermofluids 83%, Design, Materials and Manufacturing 79%.
+- **University of Bath**, MEng Aerospace Engineering with a year in industry (2025 to 2030).
+- **Team Bath Hydrobotics** (2025 to present). Besides the probe caps, I helped assemble the probe and made the electronics holder 30% lighter.
+- **Farmacia Mata, Málaga**, Pharmacy Assistant (summer 2025). Stock, the front desk and compounding medicines in the on-site lab.
 - **Sunny View School, Málaga**. A-levels: Mathematics A*, Further Mathematics A, Physics A and Chemistry A.
 
 ---
 
 ## How I work
 
+**What gets me going:** A clear plan and work to do.
 
+**What frustrates me:** When decisions are arbitrary.
 
-**What gets me going:** A clear plan and work to do
+**Strengths:** Work ethic, solving technical problems and organisation.
 
-**What frustrates me:** When the decisions are arbitrary
+**What I am working on:** My degree (aerospace does earn its reputation). When I have free time, I look for ways to improve my routine.
 
-**Strengths:** Work ethic, tecnical problems and organisation
-
-**What I am working on:** My degree (Aerospace does earn its reputation), however when i have free time im looking for ways to improve my current routine
-
-**How I communicate:** I say things dirrectly, trying to comunicate as easily as posible.
+**How I communicate:** I say things directly and try to communicate as simply as possible.
 
 ---
 
 ## Outside engineering
 
-I am on the University of Bath kickboxing team. I have read many books on space, like *Rocket Men* by Robert Kurson.
-I am a body buildbuilder, I have done a hole course worth of research into hypertrophy, I treat this more like a science and a way of life.
-I am very religious, I am events manager for the catholic society at the Uni of bath, I am a member  of the confraternity of the holy sepulcure and our lady of solitude, and of the confraternity of the true cross. I was also port of the  eqlisisatical choir of the confraternity of christ of love and our lady of charity
+I am on the University of Bath kickboxing team. I am also a bodybuilder. I have done a whole course's worth of research into hypertrophy, and I treat it more like a science and a way of life.
+
+I am very religious. I am Events Manager for the Catholic Society at the University of Bath, and a member of the Confraternity of the Holy Sepulchre and Our Lady of Solitude and of the Confraternity of the True Cross. I was also part of the ecclesiastical choir of the Confraternity of Christ of Love and Our Lady of Charity.
+
+I have read many books on space, like *Rocket Men* by Robert Kurson.
 
 ## My vision
 
-It has been 5 years since I first discovered the philosophy of trying to be better and improving ones self. If i continue in 5 years i will be unrecongisibe. I am convinced that if i keep it up, I will achieve all my dreams regardless of luck. I want to be in a comunity in which i can find like minded individuals
+It has been five years since I first discovered the philosophy of trying to be better and improving oneself. If I keep going, in five years I will be unrecognisable. I am convinced that if I keep it up, I will achieve all my dreams regardless of luck. I want to be in a community where I can find like-minded individuals.
+
 ## Links
 
 - **GitHub:** https://github.com/ManuelVillaviejaRomero
 - **LinkedIn:** https://www.linkedin.com/in/manuel-villavieja-romero/
+
+## Portfolio
+
+My projects in more detail, with pictures: https://manuelvillaviejaromero.github.io
